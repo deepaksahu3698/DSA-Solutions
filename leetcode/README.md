@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0295-find-median-from-data-stream) |
+| [1009-pancake-sorting](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1009-pancake-sorting) |
 ## Stack
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0542-01-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
+| [1009-pancake-sorting](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1009-pancake-sorting) |
 | [1046-max-consecutive-ones-iii](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
 | [1047-maximize-sum-of-array-after-k-negations](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1047-maximize-sum-of-array-after-k-negations) |
 | [1256-rank-transform-of-an-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1256-rank-transform-of-an-array) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0011-container-with-most-water) |
+| [1009-pancake-sorting](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1009-pancake-sorting) |
 | [1047-maximize-sum-of-array-after-k-negations](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1047-maximize-sum-of-array-after-k-negations) |
 | [1285-balance-a-binary-search-tree](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1285-balance-a-binary-search-tree) |
 ## Tree
@@ -220,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0295-find-median-from-data-stream) |
+| [1009-pancake-sorting](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1009-pancake-sorting) |
 | [1047-maximize-sum-of-array-after-k-negations](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1047-maximize-sum-of-array-after-k-negations) |
 | [1256-rank-transform-of-an-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1256-rank-transform-of-an-array) |
 ## Heap (Priority Queue)
