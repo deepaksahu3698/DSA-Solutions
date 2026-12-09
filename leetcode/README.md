@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0215-kth-largest-element-in-an-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
+| [0542-01-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [1046-max-consecutive-ones-iii](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
 | [1047-maximize-sum-of-array-after-k-negations](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1047-maximize-sum-of-array-after-k-negations) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
+| [0542-01-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0542-01-matrix) |
 ## Manacher
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+| [0542-01-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0542-01-matrix) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -199,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0542-01-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0542-01-matrix) |
 | [1677-matrix-diagonal-sum](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1677-matrix-diagonal-sum) |
 | [1704-special-positions-in-a-binary-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1704-special-positions-in-a-binary-matrix) |
 ## Design
