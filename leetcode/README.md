@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0136-single-number](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0542-01-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 ## Binary Search Tree
 |  |
