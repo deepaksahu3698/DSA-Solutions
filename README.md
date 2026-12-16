@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0136-single-number](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0136-single-number) |
 | [0164-maximum-gap](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0164-maximum-gap) |
 | [0303-range-sum-query-immutable](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0739-daily-temperatures](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0739-daily-temperatures) |
@@ -190,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0053-maximum-subarray) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
