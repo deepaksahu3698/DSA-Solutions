@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0136-single-number](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0136-single-number) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0222-count-complete-tree-nodes](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/0222-count-complete-tree-nodes) |
 | [1046-max-consecutive-ones-iii](https://github.com/deepaksahu3698/DSA-Solutions/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
